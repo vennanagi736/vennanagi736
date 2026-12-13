@@ -1,93 +1,123 @@
-Hi, I'm Venna Nagi 👋
 
-AI Engineer | Software Engineer | Java Full-Stack Developer
+# Hi, I'm Venna Nagi 👋
 
-I am a Computer Science and Engineering (Data Science) student interested in building intelligent systems and practical software applications. My work spans Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, and full-stack development.
-I enjoy exploring AI model architectures, experimenting with model training and inference workflows, and integrating technology into real-world applications.
+### AI Engineer | Software Engineer | Java Full-Stack Developer
 
-About Me
-🎓 B.Tech in Computer Science & Engineering (Data Science), NRI Institute of Technology, Guntur
-🤖 Interested in AI, Machine Learning, Deep Learning, and Computer Vision
-💻 Full-stack development experience with Java, Spring Boot, React.js, and MySQL
-🔍 Interested in object detection, multi-object tracking, lane detection, and video analytics
-🛠️ Focused on building practical projects and learning through implementation
+I am a Computer Science and Engineering (Data Science) student passionate about Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, and Full-Stack Development.
 
-Featured Projects
-1. VISENTRA — Intelligent Rear-Vehicle Perception & Collision-Risk Analysis System
+I enjoy exploring AI model architectures, experimenting with model training and inference workflows, and building practical software applications.
+
+---
+
+## 🚀 About Me
+
+- 🎓 B.Tech CSE (Data Science) — NRI Institute of Technology
+- 🤖 Interested in AI, Machine Learning, Deep Learning & Computer Vision
+- 💻 Full-Stack Developer with Java, Spring Boot, React.js & MySQL
+- 🔍 Exploring Object Detection, Multi-Object Tracking and Intelligent Perception
+- 🛠️ Passionate about building practical, real-world applications
+
+---
+
+## 💻 Featured Projects
+
+### 1. VISENTRA — Intelligent Rear-Vehicle Perception System
+
 An experimental computer vision research prototype designed to analyze rear-camera road scenes and identify approaching vehicles.
 
-Work and technologies:
-RF-DETR for vehicle detection
-ByteTrack for multi-object tracking across video frames
-CurveLaneS for lane detection
-Experimental Metric3D workflow for monocular depth estimation
-Exploration of HiVT trajectory-prediction models
-Python-based AI inference and video-processing workflows
+**Key Technologies:**
+- Python, PyTorch, OpenCV
+- RF-DETR — Vehicle Detection
+- ByteTrack — Multi-Object Tracking
+- CurveLaneS — Lane Detection
+- Metric3D — Monocular Depth Estimation
+- HiVT — Trajectory Prediction Exploration
 
-Technologies:
-Python, PyTorch, OpenCV, RF-DETR, ByteTrack, CurveLaneS, Metric3D, HiVT
+🔗 **GitHub:** [VISENTRA](https://github.com/vennanagi736/VISENTRA)
 
-View VISENTRA on GitHub
-3. DEALHUNTS — Full-Stack Local-Shop Digitalization & Inventory Management Platform
+### 2. DEALHUNTS — Local-Shop Digitalization Platform
 
-A full-stack platform designed to connect local shops with customers through digital inventory management and product discovery. The application comprises 50 individual pages and supports dedicated Admin, Vendor, and Customer roles.
+A full-stack platform comprising 50 individual pages, connecting local shops with customers through digital inventory management and product discovery.
 
-Key functionality:
-Admin, Vendor, and Customer role-based workflows
-Vendor and product verification workflows
-Digital inventory and product management
-Point of Sale (POS) operations
-Product discovery and comparison
-Location-based nearby shop discovery
-Interactive maps using React-Leaflet and OpenStreetMap
-JWT authentication and role-based access control
-Technologies: Java, Spring Boot, Spring Security, JWT, Hibernate, JPA, MySQL, React.js, React-Leaflet, OpenStreetMap
+**Key Features:**
+- Admin, Vendor and Customer modules
+- Digital Inventory Management
+- Product Discovery and Comparison
+- Point of Sale (POS) Operations
+- Nearby Shop Discovery
+- Interactive Maps
+- JWT Authentication
+- Role-Based Access Control
 
-View DEALHUNTS on GitHub
-Technical Skills
-Programming Languages
-Java, Python, JavaScript, SQL, PL/SQL
-AI & Machine Learning
-Artificial Intelligence, Machine Learning, Deep Learning
-PyTorch, NumPy
-Model exploration, training workflows, inference, evaluation, and visualization
-Computer Vision
-OpenCV, RF-DETR, ByteTrack, CurveLaneS
-Object Detection, Multi-Object Tracking, Lane Detection, Video Analytics
-Experimental exposure to Metric3D and HiVT
-Backend Development
-Java, Spring Boot, Spring MVC, Spring Security
-REST APIs, JPA, Hibernate, JWT Authentication
-Frontend Development
-React.js, HTML5, CSS3
-Databases & Tools
-MySQL, Oracle, Git, GitHub, Postman, Maven
-IntelliJ IDEA, Visual Studio Code, Cloudinary
-React-Leaflet, Leaflet, OpenStreetMap
-Application Security
-Role-Based Access Control (RBAC)
-Authentication and Authorization
-Password Hashing and SQL Injection Prevention
+**Technologies:** Java, Spring Boot, Spring Security, Hibernate, JPA, MySQL, React.js, React-Leaflet, OpenStreetMap.
 
-Internship Experience
-Cybersecurity Intern — THIRANEX
-Developed a Python-based email spam detection system using machine learning techniques.
-Built a vulnerability scanner to identify open ports, service banners, and potentially outdated software.
-Developed a secure login system incorporating password hashing, authentication, SQL injection protection, and session management.
+🔗 **GitHub:** [DEALHUNTS](https://github.com/vennanagi736/DEALHUNTS)
 
-Artificial Intelligence – Deep Learning Intern — AIMER SOCIETY
-Explored and experimented with AI and Deep Learning models.
-Studied and visualized model architectures, outputs, and behavior.
-Experimented with image classification, object detection, and Generative AI models.
-Gained exposure to AI model training workflows.
+---
 
-Certifications:
-Java Programming Certification — June 2025
-Python Programming Certification — August 2023
+## 🧰 Technical Skills
 
-Connect With Me
-GitHub: @vennanagi736
-LinkedIn: Add your LinkedIn profile URL here
-Portfolio: Add your portfolio URL here
-Email: vennanagi884@gmail.com
-Building, experimenting, and learning — one project at a time.
+**Programming Languages**
+- Java, Python, JavaScript, SQL, PL/SQL
+
+**AI & Machine Learning**
+- Artificial Intelligence, Machine Learning, Deep Learning
+- PyTorch, NumPy, Model Training, Model Inference, Model Evaluation
+
+**Computer Vision**
+- OpenCV, RF-DETR, ByteTrack, CurveLaneS
+- Object Detection, Multi-Object Tracking, Lane Detection, Video Analytics
+
+**Backend Development**
+- Java, Spring Boot, Spring MVC, Spring Security
+- REST APIs, JPA, Hibernate, JWT Authentication
+
+**Frontend Development**
+- React.js, HTML5, CSS3
+
+**Databases**
+- MySQL, Oracle
+
+**Tools**
+- Git, GitHub, Postman, Maven
+- IntelliJ IDEA, VS Code, Cloudinary
+- React-Leaflet, OpenStreetMap
+
+**Application Security**
+- RBAC, Authentication, Authorization
+- Password Hashing, SQL Injection Prevention
+
+---
+
+## 💼 Internship Experience
+
+**Cybersecurity Intern — THIRANEX**
+- Developed a Python-based email spam detection system using Machine Learning.
+- Built a vulnerability scanner.
+- Developed a secure login system with authentication and SQL injection protection.
+
+**Artificial Intelligence – Deep Learning Intern — AIMER SOCIETY**
+- Explored AI and Deep Learning models.
+- Studied and visualized model architectures and outputs.
+- Experimented with Image Classification, Object Detection and Generative AI.
+
+---
+
+## 📜 Certifications
+
+- Java Programming Certification — June 2025
+- Python Programming Certification — August 2023
+
+---
+
+## 🌐 Connect With Me
+
+- 🌍 Portfolio: [Visit My Portfolio](https://vennanagi736.github.io/Portfolio/)
+- 💼 LinkedIn: [Venna Nagi](https://www.linkedin.com/in/venna-nagi-270b74368)
+- 🐙 GitHub: [vennanagi736](https://github.com/vennanagi736)
+- 🤖 VISENTRA: [GitHub Repository](https://github.com/vennanagi736/VISENTRA)
+- 🛒 DEALHUNTS: [GitHub Repository](https://github.com/vennanagi736/DEALHUNTS)
+
+---
+
+### "Building Intelligent Systems. Developing Scalable Applications. Learning Every Day."
